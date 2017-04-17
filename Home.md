@@ -23,6 +23,9 @@ Sample configuration:
 {
   "EG":{
     "Kueche":{
+      "light":{
+        "<device setup here>"
+      }
     }
   }
 }
