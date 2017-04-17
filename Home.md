@@ -11,7 +11,7 @@ Configuration of smart home devices. This json-file is parsed and used for logic
 * The rooms finally contain a list of the smart devices. At this level only predefined key strings are allowed.
 
 Currently supported types are
-* [light](###devicetypelight)
+* [light](#devicetypelight)
 * heating
 * shutter
 * receptacle
