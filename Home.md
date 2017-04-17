@@ -12,9 +12,9 @@ Configuration of smart home devices. This json-file is parsed and used for logic
 
 Currently supported types are
 * [light](#light)
-* heating
-* shutter
-* receptacle
+* [heating](#heating)
+* [shutter](#shutter)
+* [receptacle](#receptacle)
 
 Sample configuration:
 
@@ -50,8 +50,8 @@ Device type 'light'.
 
 ```
 
-### device type - heating
+### heating
 
-### device type - shutter
+### shutter
 
-### device type - receptacle
+### receptacle
