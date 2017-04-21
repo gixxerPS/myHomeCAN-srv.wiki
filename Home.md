@@ -52,6 +52,8 @@ Device type 'light'.
 
 ### heating
 
+Also defines the input for the actual value of the temperature
+
 ### shutter
 
 ### receptacle
