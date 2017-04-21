@@ -23,8 +23,11 @@ Sample configuration:
 {
   "EG":{
     "Kueche":{
-      "light":{
-        "<device setup here>"
+      "Esstisch":{
+        "type": "light"
+      },
+      "Fenster Spuele":{
+        "type": "shutter"
       }
     }
   }
@@ -36,24 +39,49 @@ Sample configuration:
 
 Device type 'light'.
 
+Sample:
 ```js
-
-"light": {
-        "desc"      : "Spuele",
-        "out_addr"  : "10000001",
-        "out_offs"  : 1,
-        "rm_addr"   : "01100001",
-        "rm_offs"   : 1,
-        "man_addr"  : "01100001",
-        "man_offs"  : 2
+"Esstisch": {
+        "type"      : "light",
+        "out_addr"  : "10000001.1",
+        "rm_addr"   : "01100001.1",
+        "man_addr"  : "01100001.2"
       }
-
 ```
+
+| Key           | Description | Datatype |
+| ------------- |-------------|-----|
+| type          | device type | string  |
+| out_addr      | network address of output | string |
+| rm_addr       | network address of feedback light | string  |
 
 ### heating
 
-Also defines the input for the actual value of the temperature
+```js
+"Fenster_Auffahrt": {
+        "type"          : "heating",
+        "actval_addr"   : "01000001.1",
+        "ctrl_val_addr" : "01100001.6"
+      }
+```
 
 ### shutter
 
+```js
+"Auffahrt": {
+        "type"          : "shutter",
+        "out_up_addr"   : "10000001.2",
+        "out_down_addr" : "01100001.3",
+        "man_up_addr"   : "01100001.4",
+        "man_down_addr" : "01100001.5"
+      }
+```
 ### receptacle
+
+```js
+"Arbeitsflaeche": {
+        "type"          : "receptacle",
+        "out_addr"      : "10000001.2",
+        "man_addr"      : "01100001.4"
+      }
+```
