@@ -44,8 +44,8 @@ Sample:
 "Esstisch": {
         "type"      : "light",
         "out_addr"  : "10000001.1",
-        "rm_addr"   : "01100001.1",
-        "man_addr"  : "01100001.2"
+        "rm_addr"   : ["01100001.1"],
+        "man_addr"  : ["01100001.2"]
       }
 ```
 
@@ -53,7 +53,8 @@ Sample:
 | ------------- |-------------|-----|
 | type          | device type | string  |
 | out_addr      | network address of output | string |
-| rm_addr       | network address of feedback light | string  |
+| rm_addr       | network address of feedback light | array of string  |
+| man_addr | network address of manual control button | array of string  |
 
 ### heating
 
