@@ -52,9 +52,9 @@ Sample:
 | Key           | Description | Datatype |
 | ------------- |-------------|-----|
 | type          | device type | string  |
-| out_addr      | network address of output <id>.<subid>, where subid is zerobased | string |
-| rm_addr       | network address of feedback light <id>.<subid>, where subid is zerobased | array of string  |
-| man_addr | network address of manual control button <id>.<subid>, where subid is zerobased | array of string  |
+| out_addr      | network address of output. format: <_id_>.<_subid_>, where <_subid_> is zerobased | string |
+| rm_addr       | network address of feedback light. format: <_id_>.<_subid_>, where <_subid_> is zerobased | array of string  |
+| man_addr | network address of manual control button. format: <_id_>.<_subid_>, where <_subid_> is zerobased | array of string  |
 
 ### heating
 
