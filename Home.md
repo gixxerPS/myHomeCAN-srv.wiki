@@ -43,18 +43,18 @@ Sample:
 ```js
 "Esstisch": {
         "type"      : "light",
-        "out_addr"  : "10000001.1",
-        "rm_addr"   : ["01100001.1"],
-        "man_addr"  : ["01100001.2"]
+        "out_addr"  : "10000001.001.1",
+        "rm_addr"   : ["01100001.001.1"],
+        "man_addr"  : ["01100001.001.2"]
       }
 ```
 
 | Key           | Description | Datatype |
 | ------------- |-------------|-----|
 | type          | device type | string  |
-| out_addr      | network address of output. format: <_id_>.<_subid_>, where <_subid_> is zerobased | string |
-| rm_addr       | network address of feedback light. format: <_id_>.<_subid_>, where <_subid_> is zerobased | array of string  |
-| man_addr | network address of manual control button. format: <_id_>.<_subid_>, where <_subid_> is zerobased | array of string  |
+| out_addr      | network address of output. format: <_id_>.<code>.<_subid_>, where <_subid_> is zerobased | string |
+| rm_addr       | network address of feedback light. format: <_id_>.<code>.<_subid_>, where <_subid_> is zerobased | array of string  |
+| man_addr | network address of manual control button. format: <_id_>.<code>.<_subid_>, where <_subid_> is zerobased | array of string  |
 
 ### heating
 
