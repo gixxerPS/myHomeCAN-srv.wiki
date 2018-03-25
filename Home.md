@@ -1,7 +1,9 @@
 Welcome to the myHomeCAN-srv wiki!
 
-a little bit of description of the server concept...
-coming soon...
+## server start
+
+1. make sure can0 is up via 'ifconfig'
+2. node index.js
 
 ## config/homeconfig.json
 
