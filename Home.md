@@ -89,6 +89,10 @@ Sample:
       }
 ```
 
+# debug
 
+Set debug log level via environment
+
+`export MYHOMECANDEBUG=server can`
 
 http://nodesource.com/blog/running-your-node-js-app-with-systemd-part-1/
