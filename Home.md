@@ -45,9 +45,9 @@ Sample:
 ```js
 "Esstisch": {
         "type"      : "light",
-        "out_addr"  : "10000001.001.1",
-        "rm_addr"   : ["01100001.001.1"],
-        "man_addr"  : ["01100001.001.2"]
+        "out_addr"  : "61.1.1",
+        "rm_addr"   : ["81.1.1"],
+        "man_addr"  : ["81.1.2"]
       }
 ```
 
@@ -73,10 +73,10 @@ Sample:
 ```js
 "Auffahrt": {
         "type"          : "shutter",
-        "out_up_addr"   : "10000001.2",
-        "out_down_addr" : "01100001.3",
-        "man_up_addr"   : "01100001.4",
-        "man_down_addr" : "01100001.5"
+        "out_up_addr"   : "61.2",
+        "out_down_addr" : "61.3",
+        "man_up_addr"   : "81.4",
+        "man_down_addr" : "81.5"
       }
 ```
 ### receptacle
@@ -84,8 +84,8 @@ Sample:
 ```js
 "Arbeitsflaeche": {
         "type"          : "receptacle",
-        "out_addr"      : "10000001.2",
-        "man_addr"      : "01100001.4"
+        "out_addr"      : "62.2",
+        "man_addr"      : "82.4"
       }
 ```
 
