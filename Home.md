@@ -18,6 +18,8 @@ Currently supported types are
 * [heating](#heating)
 * [shutter](#shutter)
 * [receptacle](#receptacle)
+* [valve](#valve)
+* [tank](#tank)
 
 Sample configuration:
 
