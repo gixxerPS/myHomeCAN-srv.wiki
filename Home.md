@@ -11,6 +11,7 @@ Configuration of smart home devices. This json-file is parsed and used for logic
 * The first level is interpreted as floors.
 * The second level is interpreted as rooms.
 * The rooms finally contain a list of the smart devices. At this level only predefined key strings are allowed.
+* An item can be uniquely identified by [floor][room][device_key]
 
 Currently supported types are
 * [light](#light)
