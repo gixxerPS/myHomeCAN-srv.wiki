@@ -99,3 +99,26 @@ Set debug log level via environment
 `export MYHOMECANDEBUG='server can'`
 
 http://nodesource.com/blog/running-your-node-js-app-with-systemd-part-1/
+
+# 4.1	Einrichtung service
+sudo systemctl restart myhomecan
+oder 
+sudo service myhomecan restart
+Datei: /lib/systemd/system/myhomecan.service
+```js
+[Unit]
+Description=myHomeCAN-srv
+Documentation=https://github.com/gixxerPS/myHomeCAN-srv
+After=network.target
+
+[Service]
+Environment=
+Type=simple
+User=pi
+ExecStart=/usr/local/bin/node /home/pi/myHomeCAN-srv/index.js
+Restart=on-failure
+WorkingDirectory=/home/pi/myHomeCAN-srv
+
+[Install]
+WantedBy=multi-user.target
+```
